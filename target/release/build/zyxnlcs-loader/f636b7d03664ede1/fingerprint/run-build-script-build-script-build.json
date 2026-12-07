@@ -1,0 +1,1 @@
+{"rustc":16385448910752380894,"features":"","declared_features":"","target":0,"profile":0,"path":0,"deps":[[633597647380723860,"build_script_build",false,16109868771264174130]],"local":[{"RerunIfChanged":{"output":"release\\build\\zyxnlcs-loader/f636b7d03664ede1\\run\\stdout","paths":["app.manifest","build.rs"]}}],"rustflags":[],"config":0,"compile_kind":0}

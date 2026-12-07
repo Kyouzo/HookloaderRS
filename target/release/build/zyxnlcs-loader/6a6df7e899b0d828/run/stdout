@@ -1,0 +1,5 @@
+cargo:rerun-if-changed=app.manifest
+cargo:rerun-if-changed=build.rs
+cargo:rustc-link-arg-bins=/MANIFEST:EMBED
+cargo:rustc-link-arg-bins=/MANIFESTINPUT:D:\ROS\RosInternalDP\hookloader\rs\app.manifest
+cargo:rustc-link-arg-bins=/MANIFESTUAC:NO

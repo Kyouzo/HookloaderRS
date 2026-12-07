@@ -1,0 +1,25 @@
+[package]
+name = "zyxnlcs-loader"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Rust rebuild of the zyxnlcs DLL loader (manual map injector)"
+
+[[bin]]
+name = "zynxlc"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = "symbols"
+panic = "abort"
+
+[features]
+# The UAC manifest blocks the test harness from launching (error 740), so tests
+# run with `--no-default-features`.
+default = ["embed-manifest"]
+embed-manifest = []
+
+[dependencies]
